@@ -33,7 +33,9 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+~~~
 Page 1:
+
  <!DOCTYPE html>
 <html>
 <head>
@@ -113,6 +115,7 @@ Page 4:
 <div class="label" ><div class="text-wrapper" >Thank you!!</div></div>
 </body>
 </html>
+~~~
 
 
 ## OUTPUT:
